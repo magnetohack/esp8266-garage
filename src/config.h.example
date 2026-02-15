@@ -1,0 +1,14 @@
+/*
+ * config.h — WiFi credentials for the garage door opener.
+ *
+ * Copy this file to config.h and fill in your values.
+ * config.h is excluded from version control (.gitignore).
+ */
+
+#ifndef CONFIG_H
+#define CONFIG_H
+
+#define AP_SSID     "moria"
+#define AP_PASSWORD "your-password-here"
+
+#endif

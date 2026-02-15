@@ -3,3 +3,6 @@ src/config.h
 
 # PlatformIO build artifacts
 .pio/
+
+# Session notes
+garagedoor_esp8266.md
